@@ -208,3 +208,20 @@ tbody tr:hover { background: #eddfeb; }
   .chip-budgets div { padding: 7px 4px; }
   .result-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
+
+:root { --paper:#f2eff8; --surface:#fcfbff; --ink:#292042; --muted:#5e5273; --line:#cec3df; --lilac:#ebe3fb; --butter:#f8e4a7; --ice:#c4e4ee; }
+.topbar { background:#faf7ff; border-bottom:1px solid var(--line); }
+.topbar nav a { border-radius:7px; padding:5px 7px; }
+.topbar nav a:hover { background:var(--lilac); text-decoration:none; }
+.workspace-info { flex-wrap:wrap; }
+.editor-link { color:#fcfbff; background:#4b346e; border-radius:8px; padding:8px 11px; text-decoration:none; font-weight:750; }
+.editor-link:hover { background:#352450; }
+.metrics-grid { border:1px solid var(--line); border-radius:11px; overflow:hidden; background:var(--line); }
+.panel { border-color:var(--line); border-radius:12px; box-shadow:0 8px 22px #2920420c; }
+.panel-heading,.composer-footer { border-color:var(--line); }
+.tenant.active { box-shadow:0 0 0 2px #7656a156; }
+@media(prefers-reduced-motion:no-preference) {
+  .tenant,.primary-button,.editor-link,.topbar nav a { transition:background-color 140ms ease,box-shadow 140ms ease; }
+  .job-result:not(.hidden) { animation:dock-result 200ms ease-out; }
+  @keyframes dock-result { from { opacity:0; transform:translateY(3px); } }
+}

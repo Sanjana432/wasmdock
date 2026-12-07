@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#25152f">
+  <meta name="theme-color" content="#292042">
   <title>WasmDock — Plugin execution lab</title>
   <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/static/style.css">
@@ -21,9 +21,10 @@
       <section class="intro">
         <div class="intro-text">
           <p class="eyebrow">WEBASSEMBLY EXECUTION LAB</p>
-          <h1>Run a plugin.<br><em>Set its limits.</em></h1>
-          <p class="intro-copy">Write a small module, set its budget, and inspect exactly what happens inside Wasmtime.</p>
+          <h1>WebAssembly<br><em>plugin runner</em></h1>
+          <p class="intro-copy">Choose a sample or write a module. Set its limits, run it in Wasmtime, and inspect its resource use.</p>
           <div class="workspace-info">
+            <a class="editor-link" href="#workspace">Open plugin editor <span aria-hidden="true">↓</span></a>
             <span class="workspace-label">Demo tenant</span>
             <div class="tenant-picker" role="group" aria-label="Select tenant">
               <button class="tenant active" data-tenant="alpha" aria-pressed="true"><span class="tenant-dot alpha"></span>Alpha</button>

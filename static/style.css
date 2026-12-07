@@ -214,6 +214,7 @@ tbody tr:hover { background: #eddfeb; }
 .topbar nav a { border-radius:7px; padding:5px 7px; }
 .topbar nav a:hover { background:var(--lilac); text-decoration:none; }
 .workspace-info { flex-wrap:wrap; }
+.intro-text h1 { font-size:clamp(42px,5.8vw,78px); overflow-wrap:anywhere; }
 .editor-link { color:#fcfbff; background:#4b346e; border-radius:8px; padding:8px 11px; text-decoration:none; font-weight:750; }
 .editor-link:hover { background:#352450; }
 .metrics-grid { border:1px solid var(--line); border-radius:11px; overflow:hidden; background:var(--line); }

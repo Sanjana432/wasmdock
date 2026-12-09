@@ -109,3 +109,5 @@ Jobs are executed once by this scheduler; queued/running jobs are marked interru
 Built a Wasmtime-based plugin execution platform with WASI capability controls, instruction and memory budgets, process isolation, fair tenant scheduling and an interactive execution dashboard; validated failure behavior with real WebAssembly tests and reproducible benchmarks.
 
 License: [MIT](LICENSE).
+
+[Engineering walkthrough](ENGINEERING.md) covers a reproducible comparison, the expected evidence, and the model boundary.
